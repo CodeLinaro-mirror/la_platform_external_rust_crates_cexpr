@@ -1,13 +1,13 @@
 name: "cexpr"
-description: "A C expression parser and evaluator."
+description: "A C expression parser and evaluator"
 third_party {
   url {
     type: HOMEPAGE
     value: "https://crates.io/crates/cexpr"
   }
   url {
-    type: GIT
-    value: "https://github.com/jethrogb/rust-cexpr"
+    type: ARCHIVE
+    value: "https://static.crates.io/crates/cexpr/cexpr-0.4.0.crate"
   }
   version: "0.4.0"
   license_type: NOTICE
